@@ -1,0 +1,12 @@
+# Google GenAI SDK (v1.0+ for Client/Types support)
+google-genai>=1.0.0
+
+# Core Logic & Data Structures
+networkx>=3.2.1        # Graph topology, topological_sort
+pydantic>=2.6.0        # Strict data validation (BaseModel)
+
+# Environment & Configuration
+python-dotenv>=1.0.0   # Loading .env variables
+
+# CLI Interface
+rich>=13.7.0           # Terminal formatting, panels, spinners
